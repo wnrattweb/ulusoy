@@ -300,3 +300,16 @@ footer ul li a:hover {
         line-height: 8rem;
     }
 }
+
+.uzungol-guide-link {
+    min-height: 44px;
+}
+
+.uzungol-guide-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+.tab-pane .uzungol-guide-link {
+    color: #fff;
+}
