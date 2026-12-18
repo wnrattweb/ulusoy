@@ -12,15 +12,14 @@
         <link rel="apple-touch-icon" href="images/apple-touch-icon-57x57.png">
         <link rel="apple-touch-icon" sizes="72x72" href="images/apple-touch-icon-72x72.png">
         <link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-114x114.png">
-        <!-- google fonts preconnect -->
-        <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <!-- style sheets and font icons  -->
         <link rel="stylesheet" href="css/vendors.min.css"/>
         <link rel="stylesheet" href="css/icon.min.css"/>
         <link rel="stylesheet" href="css/style.css"/>
         <link rel="stylesheet" href="css/responsive.css"/>
         <link rel="stylesheet" href="css/ulusoy.css" /> 
+        <link rel="stylesheet" href="privacy-assets/privacy.css">
+<script defer src="privacy-assets/privacy.js" data-analytics="true" data-cookie-policy="cookie-policy.html"></script>
     </head>
     <body data-mobile-nav-style="full-screen-menu" data-mobile-nav-bg-color="#000000" class="custom-cursor">
         <!-- start cursor -->
@@ -263,57 +262,56 @@
                     </div> 
                     <div class="row row-cols-md-1 justify-content-center mb-5 sm-mb-0"  data-anime='{ "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                         <div class="col-xl-9 col-lg-10 col-md-12">
-                            <form action="email-templates/contact-form.php" method="post" class="contact-form-style-03">
+                            <form id="contact-email-form" action="mailto:hello@ulusoy.co" method="post" enctype="text/plain" class="contact-form-style-03">
                                 <div class="row">
                                     <div class="col-md-6">
-                                        <label for="exampleInputEmail1" class="form-label fs-13 text-uppercase text-dark-gray fw-600 mb-0">Your good name*</label>
+                                        <label for="contact-name" class="form-label fs-13 text-uppercase text-dark-gray fw-600 mb-0">Your good name*</label>
                                         <div class="position-relative form-group mb-25px">
                                             <span class="form-icon"><i class="bi bi-emoji-smile text-dark-gray"></i></span>
-                                            <input class="fs-16 ps-0 border-radius-0px border-color-dark-gray bg-transparent form-control required" id="exampleInputEmail1" type="text" name="name" placeholder="What's your good name?" />
+                                            <input class="fs-16 ps-0 border-radius-0px border-color-dark-gray bg-transparent form-control" id="contact-name" type="text" name="name" autocomplete="name" required maxlength="100" placeholder="What's your good name?" />
                                         </div>
                                     </div>
                                     <div class="col-md-6">
-                                        <label for="exampleInputEmail1" class="form-label fs-13 text-uppercase text-dark-gray fw-600 mb-0">Your email address*</label>
+                                        <label for="contact-email" class="form-label fs-13 text-uppercase text-dark-gray fw-600 mb-0">Your email address*</label>
                                         <div class="position-relative form-group mb-25px">
                                             <span class="form-icon"><i class="bi bi-envelope text-dark-gray"></i></span>
-                                            <input class="fs-16 ps-0 border-radius-0px border-color-dark-gray bg-transparent form-control required" id="exampleInputEmail2" type="email" name="email" placeholder="Enter your email address" />
+                                            <input class="fs-16 ps-0 border-radius-0px border-color-dark-gray bg-transparent form-control" id="contact-email" type="email" name="email" autocomplete="email" required maxlength="254" placeholder="Enter your email address" />
                                         </div>
                                     </div>
                                     <div class="col-md-6">
-                                        <label for="exampleInputEmail1" class="form-label fs-13 text-uppercase text-dark-gray fw-600 mb-0">Your phone number*</label>
+                                        <label for="contact-phone" class="form-label fs-13 text-uppercase text-dark-gray fw-600 mb-0">Your phone number</label>
                                         <div class="position-relative form-group mb-25px">
                                             <span class="form-icon"><i class="bi bi-telephone text-dark-gray"></i></span>
-                                            <input class="fs-16 ps-0 border-radius-0px border-color-dark-gray bg-transparent form-control required" id="exampleInputEmail3" type="tel" name="phone" placeholder="Enter your phone number" />
+                                            <input class="fs-16 ps-0 border-radius-0px border-color-dark-gray bg-transparent form-control" id="contact-phone" type="tel" name="phone" autocomplete="tel" maxlength="40" placeholder="Enter your phone number" />
                                         </div>
                                     </div> 
                                     <div class="col-md-6">
-                                        <label for="exampleInputEmail1" class="form-label fs-13 text-uppercase text-dark-gray fw-600 mb-0">Your subject</label>
+                                        <label for="contact-subject" class="form-label fs-13 text-uppercase text-dark-gray fw-600 mb-0">Your subject</label>
                                         <div class="position-relative form-group mb-25px">
                                             <span class="form-icon"><i class="bi bi-journals text-dark-gray"></i></span>
-                                            <input class="fs-16 ps-0 border-radius-0px border-color-dark-gray bg-transparent form-control" id="exampleInputEmail4" type="text" name="subject" placeholder="How can we help you?" />
+                                            <input class="fs-16 ps-0 border-radius-0px border-color-dark-gray bg-transparent form-control" id="contact-subject" type="text" name="subject" maxlength="150" placeholder="How can we help you?" />
                                         </div>
                                     </div>
                                     <div class="col-12 mb-35px">
-                                        <label for="exampleInputEmail1" class="form-label fs-13 text-uppercase text-dark-gray fw-600 mb-0">Your message</label>
+                                        <label for="contact-message" class="form-label fs-13 text-uppercase text-dark-gray fw-600 mb-0">Your message*</label>
                                         <div class="position-relative form-group form-textarea mb-0"> 
-                                            <textarea class="fs-16 ps-0 border-radius-0px border-color-dark-gray bg-transparent form-control" name="comment" placeholder="Describe about your message" rows="4"></textarea>
+                                            <textarea class="fs-16 ps-0 border-radius-0px border-color-dark-gray bg-transparent form-control" id="contact-message" name="comment" required maxlength="1200" placeholder="Describe about your message" rows="4"></textarea>
                                             <span class="form-icon"><i class="bi bi-chat-square-dots text-dark-gray"></i></span>
                                         </div>
                                     </div>
                                     <div class="col-md-8 sm-mb-30px text-center text-md-start">
-                                        <p class="mb-0 fs-15 lh-26 w-80 md-w-85 sm-w-100">We are committed to protecting your privacy. We will never collect information about you without your explicit consent.</p>
+                                        <p class="mb-0 fs-15 lh-26 w-80 md-w-85 sm-w-100">This form opens a draft in your email app. See our <a class="text-decoration-underline" href="privacy.html#contact-data">Privacy Notice</a> or <a href="kvkk.html#contact-data" class="text-decoration-underline" lang="tr" hreflang="tr">KVKK Aydınlatma Metni</a> for how we handle enquiries.</p>
                                     </div>
                                     <div class="col-md-4 text-center text-md-end mt-5px">
-                                        <input id="exampleInputEmail5" type="hidden" name="redirect" value="">
-                                        <button class="btn btn-medium btn-dark-gray btn-box-shadow btn-switch-text left-icon submit" type="submit">
+                                        <button class="btn btn-medium btn-dark-gray btn-box-shadow btn-switch-text left-icon" type="submit">
                                             <span>
                                                 <span><i class="fa-regular fa-paper-plane"></i></span>
-                                                <span class="btn-double-text" data-text="Send message">Send message</span>
+                                                <span class="btn-double-text" data-text="Open email draft">Open email draft</span>
                                             </span>
                                         </button>
                                     </div>
                                     <div class="col-12 text-center">
-                                        <div class="form-results mt-20px d-none"></div>
+                                        <p id="contact-email-status" class="mt-20px" role="status" hidden>If your email app did not open, you can email <a class="text-decoration-underline" href="mailto:hello@ulusoy.co">hello@ulusoy.co</a> directly.</p>
                                     </div>
                                 </div>
                             </form>
@@ -366,6 +364,12 @@
                         <span class="text-dark-gray ls-minus-05px">&copy; 2025 Ulusoy. <span class="fw-600">Tourism Advisory</span></span>
                     </div>
                 </div>
+            <nav class="privacy-links" aria-label="Privacy">
+  <a href="privacy.html">Privacy Notice</a>
+  <a href="cookie-policy.html">Cookie Policy</a>
+  <a href="cookie-policy.html#preferences" data-privacy-settings>Cookie Settings</a>
+  <a href="kvkk.html" hreflang="tr" lang="tr">Türkçe KVKK</a>
+</nav>
             </div>
         </footer>
         <!-- end footer -->  
@@ -380,14 +384,25 @@
         <script type="text/javascript" src="js/jquery.js"></script>
         <script type="text/javascript" src="js/vendors.min.js"></script>
         <script type="text/javascript" src="js/main.js"></script>
-        <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YFSSHSYPLT"></script>
-<script>
+        <!-- Optional analytics activates only after consent. -->
+<script type="text/plain" data-privacy-category="analytics">
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
   gtag('js', new Date());
-
-  gtag('config', 'G-YFSSHSYPLT');
-</script> 
+  gtag('config', 'G-YFSSHSYPLT', {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false,
+    cookie_expires: 15552000,
+    cookie_update: false
+  });
+</script>
+<script type="text/plain" data-privacy-category="analytics" data-privacy-src="https://www.googletagmanager.com/gtag/js?id=G-YFSSHSYPLT"></script>
+        <script defer src="js/contact-email.js"></script>
     </body>
 </html>

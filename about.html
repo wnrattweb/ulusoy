@@ -12,15 +12,14 @@
         <link rel="apple-touch-icon" href="images/apple-touch-icon-57x57.png">
         <link rel="apple-touch-icon" sizes="72x72" href="images/apple-touch-icon-72x72.png">
         <link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-114x114.png">
-        <!-- google fonts preconnect -->
-        <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <!-- style sheets and font icons  -->
         <link rel="stylesheet" href="css/vendors.min.css"/>
         <link rel="stylesheet" href="css/icon.min.css"/>
         <link rel="stylesheet" href="css/style.css"/>
         <link rel="stylesheet" href="css/responsive.css"/>
         <link rel="stylesheet" href="css/ulusoy.css" /> 
+        <link rel="stylesheet" href="privacy-assets/privacy.css">
+<script defer src="privacy-assets/privacy.js" data-analytics="true" data-cookie-policy="cookie-policy.html"></script>
     </head>
     <body data-mobile-nav-style="full-screen-menu" data-mobile-nav-bg-color="#000000" class="custom-cursor">
         <!-- start cursor -->
@@ -315,6 +314,12 @@
                         <span class="text-dark-gray ls-minus-05px">&copy; 2025 Ulusoy. <span class="fw-600">Tourism Advisory</span></span>
                     </div>
                 </div>
+            <nav class="privacy-links" aria-label="Privacy">
+  <a href="privacy.html">Privacy Notice</a>
+  <a href="cookie-policy.html">Cookie Policy</a>
+  <a href="cookie-policy.html#preferences" data-privacy-settings>Cookie Settings</a>
+  <a href="kvkk.html" hreflang="tr" lang="tr">Türkçe KVKK</a>
+</nav>
             </div>
         </footer>
         <!-- end footer -->  
@@ -329,14 +334,24 @@
         <script type="text/javascript" src="js/jquery.js"></script>
         <script type="text/javascript" src="js/vendors.min.js"></script>
         <script type="text/javascript" src="js/main.js"></script>
-        <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YFSSHSYPLT"></script>
-<script>
+        <!-- Optional analytics activates only after consent. -->
+<script type="text/plain" data-privacy-category="analytics">
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
   gtag('js', new Date());
-
-  gtag('config', 'G-YFSSHSYPLT');
-</script> 
+  gtag('config', 'G-YFSSHSYPLT', {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false,
+    cookie_expires: 15552000,
+    cookie_update: false
+  });
+</script>
+<script type="text/plain" data-privacy-category="analytics" data-privacy-src="https://www.googletagmanager.com/gtag/js?id=G-YFSSHSYPLT"></script>
     </body>
 </html>
